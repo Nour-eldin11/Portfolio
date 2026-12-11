@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 550" role="img" aria-labelledby="title desc">
+<title id="title">Forge Gym project cover</title><desc id="desc">Bold dark gym website concept with orange accents and training cards.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#141719"/><stop offset="1" stop-color="#27211b"/></linearGradient><linearGradient id="orange" x2="1" y2="0"><stop stop-color="#ffb13b"/><stop offset="1" stop-color="#f36c28"/></linearGradient></defs>
+<rect width="1200" height="550" fill="url(#bg)"/><path d="M710 0L1200 0 1200 550 1010 550Z" fill="#402a1c" opacity=".55"/><path d="M845 0L1105 0 880 550 620 550Z" fill="#ffffff" opacity=".025"/>
+<rect x="72" y="48" width="1056" height="452" rx="12" fill="#121416" stroke="#6f5133" stroke-width="2"/>
+<text x="103" y="103" fill="#fff" font-family="Arial,sans-serif" font-weight="900" font-size="31" letter-spacing="3">FORGE<tspan fill="#f99b36">.</tspan></text>
+<g fill="#cac8c5" font-family="Arial,sans-serif" font-size="15" letter-spacing="2"><text x="620" y="99">HOME</text><text x="724" y="99">PROGRAMS</text><text x="878" y="99">TRAINERS</text></g>
+<rect x="1004" y="74" width="94" height="38" rx="5" fill="url(#orange)"/><text x="1020" y="99" fill="#171411" font-family="Arial,sans-serif" font-weight="700" font-size="14">JOIN NOW</text>
+<text x="106" y="184" fill="#f9a03d" font-family="Arial,sans-serif" font-weight="700" font-size="15" letter-spacing="4">TRAIN HARD. LIVE STRONG.</text>
+<text x="101" y="261" fill="#f4f2ef" font-family="Arial,sans-serif" font-weight="900" font-size="72">BUILD YOUR</text><text x="101" y="335" fill="url(#orange)" font-family="Arial,sans-serif" font-weight="900" font-size="72">STRONGER SELF</text>
+<text x="105" y="375" fill="#b8b6b3" font-family="Arial,sans-serif" font-size="17">Strength, discipline, and community in every session.</text>
+<rect x="105" y="402" width="170" height="47" rx="5" fill="url(#orange)"/><text x="128" y="432" fill="#181613" font-family="Arial,sans-serif" font-size="16" font-weight="700">EXPLORE CLASSES</text>
+<g transform="translate(805 190)" stroke="#f3a54d" fill="none" stroke-width="12" stroke-linecap="round"><path d="M0 92h260"/><path d="M35 55v75M62 68v48M198 68v48M225 55v75"/><path d="M85 92h90" stroke-width="18"/></g>
+<circle cx="942" cy="282" r="145" fill="none" stroke="#fba246" stroke-opacity=".19" stroke-width="2"/><circle cx="942" cy="282" r="114" fill="none" stroke="#fba246" stroke-opacity=".18" stroke-width="2"/>
+<text x="105" y="482" fill="#a6a19a" font-family="Arial,sans-serif" font-size="14" letter-spacing="3">FORGE GYM  /  TAILWIND CSS</text>
+</svg>
