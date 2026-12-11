@@ -254,7 +254,7 @@ const projects = [
     },
     {
         title: 'PrimeCare Clinic',
-        image: 'assets/img/primecare-clinic.svg',
+        image: 'assets/img/primecare.png',
         imageAlt: 'PrimeCare Clinic project cover',
         liveUrl: 'https://nour-eldin11.github.io/primecare-clinic-react-with-index/',
         description: 'A modern healthcare website built with React.',
@@ -262,11 +262,27 @@ const projects = [
     },
     {
         title: 'Offgrid Supply',
-        image: 'assets/img/offgrid-supply.svg',
+        image: 'assets/img/offgrid.png',
         imageAlt: 'Offgrid Supply project cover',
         liveUrl: 'https://nour-eldin11.github.io/Offgrid-Supply-Website-TypeScript/',
         description: 'A streetwear storefront built with TypeScript.',
         tags: ['TypeScript', 'HTML', 'CSS'],
+    },
+    {
+        title: 'Orbit CRM',
+        image: 'assets/img/orbit-crm.svg',
+        imageAlt: 'Orbit CRM dashboard project cover',
+        liveUrl: 'https://orbit-crm-two-omega.vercel.app/login/',
+        description: 'A SaaS CRM dashboard for customer management, sales pipelines, tasks, and reporting. Built with Next.js, TypeScript, Tailwind CSS, and Supabase.',
+        tags: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Supabase'],
+    },
+    {
+        title: 'Forge Gym',
+        image: 'assets/img/forge-gym.svg',
+        imageAlt: 'Forge Gym website project cover',
+        liveUrl: 'https://nour-eldin11.github.io/forge-gym-website/',
+        description: 'A responsive gym website with class and membership sections, built as a Tailwind CSS project.',
+        tags: ['Tailwind CSS', 'HTML', 'JavaScript'],
     },
 ];
 
