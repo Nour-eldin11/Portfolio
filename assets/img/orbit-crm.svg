@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 550" role="img" aria-labelledby="title desc">
+<title id="title">Orbit CRM project cover</title><desc id="desc">Dark CRM dashboard with sidebar, chart, and summary cards.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#1b1840"/><stop offset=".55" stop-color="#181d38"/><stop offset="1" stop-color="#123a53"/></linearGradient><linearGradient id="card" x2="1" y2="1"><stop stop-color="#3e386b" stop-opacity=".95"/><stop offset="1" stop-color="#223351" stop-opacity=".9"/></linearGradient><linearGradient id="line" x2="1" y2="0"><stop stop-color="#9b75e4"/><stop offset="1" stop-color="#43c9dc"/></linearGradient></defs>
+<rect width="1200" height="550" fill="url(#bg)"/><circle cx="1030" cy="70" r="330" fill="#8c53d8" opacity=".12"/><circle cx="80" cy="480" r="240" fill="#38d1e1" opacity=".09"/>
+<rect x="80" y="58" width="1040" height="434" rx="28" fill="#1d213b" stroke="#817ba7" stroke-opacity=".6" stroke-width="2"/>
+<rect x="80" y="58" width="220" height="434" rx="28" fill="#1d1b3b"/><path d="M300 60v430" stroke="#635e89" opacity=".5"/>
+<circle cx="123" cy="103" r="15" fill="none" stroke="#b67df4" stroke-width="4"/><circle cx="133" cy="95" r="5" fill="#b67df4"/><text x="153" y="110" fill="#f1f2ff" font-family="Arial,sans-serif" font-size="28" font-weight="700">orbit</text>
+<rect x="102" y="158" width="174" height="44" rx="13" fill="#35586c"/><circle cx="123" cy="180" r="7" fill="#50cddd"/><text x="141" y="186" fill="#e8f5ff" font-family="Arial,sans-serif" font-size="17">Overview</text>
+<g fill="#9995bf" font-family="Arial,sans-serif" font-size="17"><text x="116" y="244">Customers</text><text x="116" y="291">Deals</text><text x="116" y="338">Tasks</text><text x="116" y="385">Reports</text></g>
+<text x="340" y="112" fill="#f1f2ff" font-family="Arial,sans-serif" font-size="31" font-weight="700">Your business, in focus.</text><text x="342" y="142" fill="#b6b2d0" font-family="Arial,sans-serif" font-size="16">Sales performance at a glance</text>
+<g fill="url(#card)" stroke="#8c83bb" stroke-opacity=".55"><rect x="340" y="178" width="220" height="105" rx="18"/><rect x="577" y="178" width="220" height="105" rx="18"/><rect x="814" y="178" width="264" height="105" rx="18"/><rect x="340" y="301" width="738" height="157" rx="18"/></g>
+<g fill="#c7bfdc" font-family="Arial,sans-serif" font-size="15"><text x="360" y="205">Total customers</text><text x="597" y="205">Active deals</text><text x="834" y="205">Revenue overview</text><text x="363" y="335">Sales overview</text></g>
+<g fill="#fff" font-family="Arial,sans-serif" font-weight="700" font-size="32"><text x="360" y="252">12</text><text x="597" y="252">6</text><text x="834" y="252">$128,450</text></g>
+<path d="M368 421 C417 413 438 395 475 404 S538 362 579 383 S653 369 699 385 S764 336 812 351 S869 320 923 333 S1007 312 1050 316" fill="none" stroke="url(#line)" stroke-width="5" stroke-linecap="round"/>
+<path d="M368 426h678" stroke="#767098" opacity=".5"/><text x="85" y="525" fill="#bcb7e2" font-family="Arial,sans-serif" font-size="17" letter-spacing="3">ORBIT CRM  /  SAAS DASHBOARD</text>
+</svg>
