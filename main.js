@@ -284,6 +284,14 @@ const projects = [
         description: 'A responsive gym website with class and membership sections, built as a Tailwind CSS project.',
         tags: ['Tailwind CSS', 'HTML', 'JavaScript'],
     },
+    {
+        title: 'Foodie',
+        image: 'assets/img/foodie-home.svg',
+        imageAlt: 'Foodie homepage restaurant cards screenshot',
+        liveUrl: 'https://nour-eldin11.github.io/foodie-nextjs/',
+        description: 'A food discovery interface with restaurant browsing, search, favorites, and menus. Built with Next.js, React, TypeScript, and CSS.',
+        tags: ['Next.js', 'React', 'TypeScript', 'CSS'],
+    },
 ];
 
 /*=============== PROJECT DETAILS DIALOG ===============*/
