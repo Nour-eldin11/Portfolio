@@ -2,8 +2,8 @@
 
 /*=============== CONTACT SETTINGS ===============*/
 
-// بريد استقبال الرسائل. يفتح النموذج تطبيق البريد ولا يرسل من خادم.
-const CONTACT_EMAIL = 'nooreldin20162007@gmail.com';
+// International WhatsApp number, digits only.
+const CONTACT_WHATSAPP = '201014201334';
 
 /*=============== SHARED SETTINGS ===============*/
 
@@ -361,43 +361,21 @@ document.querySelector('#project-contact').addEventListener('click', () => {
 
 /*=============== CONTACT FORM ===============*/
 
-// الرسالة تفتح كمسودة؛ الزائر يراجعها ويرسلها بنفسه من تطبيق البريد.
 const form = document.querySelector('#contact-form'),
     status = document.querySelector('#form-status');
-if (CONTACT_EMAIL) {
-    document.querySelector('#contact-submit').firstChild.textContent =
-        'Open email draft ';
-    document.querySelector('#form-note').textContent =
-        'This opens a draft in your email app. Review and send it there.';
-}
 
 form.addEventListener('submit', (event) => {
     event.preventDefault();
     const name = form.elements.name.value.trim(),
-        email = form.elements.email.value.trim(),
+        phone = form.elements.phone.value.trim(),
         message = form.elements.message.value.trim();
     if (!name || message.length < 10) {
         status.textContent =
             'Please add your name and at least 10 characters about your project.';
         return;
     }
-    const brief = `PROJECT BRIEF\nFor: Nour EL Din\n\nName: ${name}\nEmail: ${email}\nService: ${form.elements.service.value}\n\nProject details:\n${message}\n`;
-    if (CONTACT_EMAIL) {
-        window.location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent('Project inquiry from ' + name)}&body=${encodeURIComponent(brief)}`;
-        status.textContent =
-            'Email draft requested. Please send it from your email app; this website has not sent a message.';
-    } else {
-        const url = URL.createObjectURL(
-            new Blob([brief], { type: 'text/plain;charset=utf-8' }),
-        );
-        const anchor = document.createElement('a');
-        anchor.href = url;
-        anchor.download = 'project-brief.txt';
-        document.body.append(anchor);
-        anchor.click();
-        anchor.remove();
-        setTimeout(() => URL.revokeObjectURL(url), 10000);
-        status.textContent =
-            'Your project brief is ready to save. Nothing has been sent. Your details remain in this form.';
-    }
+    const brief = `PROJECT BRIEF\nFor: Nour EL Din\n\nName: ${name}\nPhone: ${phone || 'Not provided'}\nService: ${form.elements.service.value}\n\nProject details:\n${message}`;
+    window.location.href = `https://wa.me/${CONTACT_WHATSAPP}?text=${encodeURIComponent(brief)}`;
+    status.textContent =
+        'Please review and send the message in WhatsApp.';
 });
