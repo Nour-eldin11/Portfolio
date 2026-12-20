@@ -14,7 +14,7 @@
             href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='18'%20fill='%230b0d0a'/%3E%3Ctext%20x='32'%20y='45'%20text-anchor='middle'%20font-family='Arial'%20font-size='43'%20fill='%23b7ed91'%3EN%3C/text%3E%3C/svg%3E"
         />
         <link rel="stylesheet" href="style.css" />
-        <script src="main.js?v=20261212-foodie" defer></script>
+        <script src="main.js?v=20261220-whatsapp" defer></script>
     </head>
     <body>
         <a class="skip-link" href="#main">Skip to content</a>
@@ -758,8 +758,11 @@
                         </div>
                         <a
                             class="contact__email text-link"
-                            href="mailto:nooreldin20162007@gmail.com"
-                            >nooreldin20162007@gmail.com</a
+                            href="https://wa.me/201014201334" target="_blank" rel="noopener noreferrer"
+                            >WhatsApp · 01014201334</a
+                        >
+                        <a class="contact__email text-link" href="tel:+201014201334"
+                            >Call me</a
                         >
                     </div>
                     <form class="contact__form reveal" id="contact-form">
@@ -777,15 +780,14 @@
                                 />
                             </div>
                             <div class="form-field">
-                                <label for="email">Your email <span>*</span></label
+                                <label for="phone">Your phone (optional)</label
                                 ><input
-                                    id="email"
-                                    name="email"
-                                    type="email"
-                                    placeholder="you@example.com"
-                                    autocomplete="email"
-                                    maxlength="254"
-                                    required
+                                    id="phone"
+                                    name="phone"
+                                    type="tel"
+                                    placeholder="Your phone number"
+                                    autocomplete="tel"
+                                    maxlength="30"
                                 />
                             </div>
                         </div>
@@ -793,7 +795,7 @@
                             <label for="service">What do you need?</label
                             ><select name="service" id="service">
                                 <option value="Let's discuss">Select a service</option>
-                                Web Development
+                                <option>Web Development</option>
                                 <option>Web &amp; UI Design</option>
                                 <option>Motion &amp; Interaction</option>
                                 <option>Website Refinement</option>
@@ -814,11 +816,10 @@
                             ></textarea>
                         </div>
                         <p class="form-note" id="form-note">
-                            This opens a draft in your email app. Review and send it
-                            there.
+                            This opens WhatsApp with your message ready to review and send.
                         </p>
                         <button type="submit" class="button" id="contact-submit">
-                            Open email draft <span aria-hidden="true">↗</span>
+                            Open WhatsApp <span aria-hidden="true">↗</span>
                         </button>
                         <p
                             class="form-status"
